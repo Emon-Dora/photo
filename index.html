@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PXL</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav>
+  <a href="/" class="brand">PXL</a>
+  <button class="nb" onclick="up()">+ UPLOAD</button>
+</nav>
+
+<div class="c">
+  <div id="u" class="bx hidden">
+    <h2>> UPLOAD_IMAGE</h2>
+    <form id="uf">
+      <div class="fa">
+        <input type="file" id="f" accept="image/*" required onchange="g('fn').textContent=this.files[0]?.name||'SELECT_FILE'">
+        <label for="f" class="fl">[ BROWSE ] <span id="fn">SELECT_FILE</span></label>
+      </div>
+      <button class="btn">[ UPLOAD ]</button>
+    </form>
+  </div>
+
+  <div id="g"><div id="gd" class="gd"></div></div>
+
+  <div id="d" class="bx hidden">
+    <button class="bb" onclick="gal()">< BACK</button>
+    <img id="di" src="">
+    <div class="da">
+      <a id="dlb" class="btn" download>[ DOWNLOAD ]</a>
+      <button class="btn" onclick="del()">[ DELETE ]</button>
+    </div>
+  </div>
+</div>
+
+<footer>PXL 1.0</footer>
+<script src="/script.js"></script>
+</body>
+</html>
